@@ -1,0 +1,73 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0}</style>
+<title>ExamPulse</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Mukta:wght@400;600&display=swap">
+<style>
+/* Layout: exam-paper site; hero with OMR answer strip, then About, Services, Quiz, Contact */
+:root{--bg:#eef2f8;--card:#fff;--fg:#14213d;--muted:#4c5772;--line:#c9d2e3;--accent:#b84a00;--band:#14213d;--onband:#fff;--gold:#ffb703;--ok:#1b7f4b;--bad:#b3261e;
+--display:'Baloo 2',system-ui,sans-serif;--body:'Mukta',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1528;--card:#162240;--fg:#eef2f8;--muted:#b4bfd8;--line:#33436b;--accent:#ff9142;--band:#1d2d54;--ok:#5fd495;--bad:#ff8a80;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1528;--card:#162240;--fg:#eef2f8;--muted:#b4bfd8;--line:#33436b;--accent:#ff9142;--band:#1d2d54;--ok:#5fd495;--bad:#ff8a80;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 var(--body)}
+.w{max-width:960px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);z-index:5}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;padding-block:10px}
+nav b{font:800 1.35rem var(--display);margin-right:auto}nav b span{color:var(--accent)}
+nav a{color:var(--fg);text-decoration:none;font-weight:600}nav a:hover{color:var(--accent)}
+section{padding-block:48px;scroll-margin-top:80px}
+h1,h2,h3{font-family:var(--display);line-height:1.2;margin:0 0 12px;text-wrap:balance}
+h1{font-size:clamp(2.1rem,6vw,3.5rem);font-weight:800}h2{font-size:1.9rem}h3{font-size:1.2rem}
+p{margin:0 0 14px;max-width:62ch}
+.band{background:var(--band);color:var(--onband)}
+.btn{display:inline-block;background:var(--gold);color:#14213d;padding:10px 20px;border-radius:6px;font-weight:600;text-decoration:none;margin:6px 8px 0 0}
+.btn.alt{background:transparent;color:inherit;border:2px solid currentColor}
+.omr{display:flex;gap:12px;margin-top:28px}.omr i{width:40px;height:40px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:600}
+.omr i.f{background:var(--gold);color:#14213d}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;min-width:0}
+fieldset{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:0 0 14px;padding:14px 18px;min-width:0}
+legend{font-weight:600;float:left;width:100%;margin-bottom:8px}legend+*{clear:both}
+label{display:flex;gap:10px;align-items:center;padding:4px 0;cursor:pointer}input{accent-color:var(--accent);width:18px;height:18px}
+.ans{font-weight:600;margin:6px 0 0}
+button{font:600 1rem var(--body);background:var(--fg);color:var(--bg);border:0;border-radius:6px;padding:10px 20px;cursor:pointer;margin-right:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.links a{font-size:.9rem;color:var(--accent);font-weight:600;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding-block:20px;color:var(--muted);font-size:.9rem}
+</style>
+<header><nav class="w"><b>Exam<span>Pulse</span></b><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#quiz">Quiz</a><a href="#contact">Contact</a></nav></header>
+<section class="band" id="home"><div class="w">
+<h1>Daily current affairs for your next exam</h1>
+<p>Current affairs, GK, GS and MCQ quizzes for SSC, Banking, Railway and UPSC aspirants. <span lang="hi">रोज़ पढ़ें, रोज़ अभ्यास करें।</span></p>
+<a class="btn" href="#quiz">Try the quiz</a><a class="btn alt" href="https://youtube.com/@exampulses">Watch on YouTube</a>
+<div class="omr" aria-hidden="true"><i>A</i><i class="f">B</i><i>C</i><i>D</i></div>
+</div></section>
+<section id="about"><div class="w"><h2>About ExamPulse</h2>
+<p>Competitive exams reward steady revision. ExamPulse is an exam-prep channel that turns the day's news and core general knowledge into short, practice-ready questions.</p>
+<p>The aim is simple: help students build a daily study habit using free content on platforms they already use.</p></div></section>
+<section id="services"><div class="w"><h2>Services</h2><div class="grid">
+<div class="card"><h3>Daily current affairs</h3><p>Important news of the day, framed the way exams ask about it.</p></div>
+<div class="card"><h3>GK and GS practice</h3><p>History, polity, geography, science and economy basics.</p></div>
+<div class="card"><h3>MCQ quizzes</h3><p>Multiple-choice questions to test recall and find weak topics.</p></div>
+</div></div></section>
+<section id="quiz"><div class="w"><h2>5-question practice quiz</h2><p>Pick one answer for each question, then check your score.</p>
+<form id="f"><div id="q"></div><button type="submit">Check score</button><button type="reset">Start again</button><p class="ans" id="score" aria-live="polite"></p></form></div></section>
+<section id="contact"><div class="w"><h2>Contact and follow</h2><div class="grid links">
+<div class="card"><h3>YouTube</h3><a href="https://youtube.com/@exampulses">youtube.com/@exampulses</a></div>
+<div class="card"><h3>Instagram</h3><a href="https://instagram.com/exampulse.daily">instagram.com/exampulse.daily</a></div>
+<div class="card"><h3>Telegram</h3><a href="https://t.me/ExamPulse_daily">t.me/ExamPulse_daily</a></div>
+</div></div></section>
+<footer><div class="w">ExamPulse. Website created with the help of AI by Munish.</div></footer>
+<script>
+const Q=[["Which Article of the Indian Constitution abolishes untouchability?",["Article 14","Article 17","Article 21","Article 32"],1],
+["In which year was the Reserve Bank of India established?",["1935","1947","1949","1969"],0],
+["Which gas is most abundant in Earth's atmosphere?",["Oxygen","Carbon dioxide","Nitrogen","Argon"],2],
+["Who founded the city of Jaipur?",["Man Singh I","Rao Jodha","Maharana Pratap","Sawai Jai Singh II"],3],
+["Where is the headquarters of ISRO?",["Hyderabad","Bengaluru","Sriharikota","Thiruvananthapuram"],1]];
+const f=document.getElementById('f'),s=document.getElementById('score');
+document.getElementById('q').innerHTML=Q.map((q,i)=>`<fieldset><legend>${i+1}. ${q[0]}</legend><div>${q[1].map((o,j)=>`<label><input type="radio" name="q${i}" id="q${i}o${j}" value="${j}">${o}</label>`).join('')}</div><p class="ans" id="a${i}"></p></fieldset>`).join('');
+f.addEventListener('submit',e=>{e.preventDefault();let n=0;Q.forEach((q,i)=>{const c=f.querySelector(`[name=q${i}]:checked`),ok=c&&+c.value===q[2],a=document.getElementById('a'+i);if(ok)n++;a.textContent=ok?'Correct':`${c?'Wrong':'Not answered'}. Answer: ${q[1][q[2]]}`;a.style.color=ok?'var(--ok)':'var(--bad)'});s.textContent=`You scored ${n} out of ${Q.length}.`});
+f.addEventListener('reset',()=>{s.textContent='';Q.forEach((q,i)=>document.getElementById('a'+i).textContent='')});
+</script>
